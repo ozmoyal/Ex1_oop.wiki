@@ -19,12 +19,11 @@ then the represetion of this function in this class will be : plus(-1.0x^4 +2.4x
 **Constructors**
 ***
 
-**ComplexFunction(Operation op,function left,function right)** - Receiving a ENUM Operation, function left and function right, if the operation is not NONE, both left and right should not be NULL, if its NONE, right can be NULL. left can never be NULL.
+* **ComplexFunction(Operation op,function left,function right)** - Receiving a enum Operation, left and right functions.
 
-**ComplexFunction(String op,function left,function right)** - Receiving a String as the Operation can have any and only of the following operations : "plus","mul" , "div", "max", "min", "comp", "none" . if the operation is not NONE, both left and right should not be NULL, if its NONE, right can be NULL. left can never be NULL.
+* **ComplexFunction(String op,function left,function right)** - Receiving a String operation which must be legal, left and right functions.
 
-**ComplexFunction(function left)** - receiving only function left,which mean sets the Operation to None.
-Other methods that can be used in the ComplexFunction object
+* **ComplexFunction(function left)** - receiving only function left,which mean sets the Operation to None.
 
 **Methods** 
 ***
